@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub Login</title>
+    <link rel="stylesheet" href="{% static 'events/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a class="logo" href="index.html">✦ EventHub</a>
+
+    <div class="links">
+        <a href="index.html">Home</a>
+        <a href="index.html#events">Events</a>
+    </div>
+</nav>
+
+<div class="login-layout">
+
+    <div class="welcome">
+        <h1>Every Event Is<br>A New Beginning!</h1>
+        <p>Welcome to EventHub. Discover exciting events and experiences.</p>
+    </div>
+
+    <div class="login-panel">
+        <h2>Welcome Back!</h2>
+        <p>Please enter your details to sign in.</p>
+
+        <form id="loginForm">
+
+            <label>Email Address</label>
+            <input type="email" id="loginEmail"
+                   placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" id="loginPassword"
+                   placeholder="Enter your password"
+                   minlength="4" required>
+
+            <button type="submit" class="btn primary">
+                Login
+            </button>
+
+            <p id="loginMessage"></p>
+
+        </form>
+
+        <p>Don't have an account?
+            <a href="index.html#register">Register here</a>
+        </p>
+
+    </div>
+
+</div>
+
+<script src="{% static 'events/script.js' %}"></script>
+
+</body>
+</html>

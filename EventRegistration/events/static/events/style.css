@@ -1,0 +1,227 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f8fc;
+    color: #25284f;
+}
+
+.navbar {
+    background: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #35377c;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.links a {
+    text-decoration: none;
+    color: #555775;
+    margin: 12px;
+    font-weight: bold;
+}
+
+.links a:hover {
+    color: #5b5dcb;
+}
+
+.hero {
+    margin: 30px 4%;
+    padding: 80px 6%;
+    border-radius: 20px;
+    color: white;
+    background: linear-gradient(120deg, #292d63, #6566d9);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 20px 0;
+}
+
+.hero p {
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.gold {
+    background: #ffbd59;
+    color: #292b56;
+}
+
+.primary {
+    background: #5b5dcb;
+    color: white;
+}
+
+.section {
+    padding: 40px 6%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.event-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.event-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #ddd;
+}
+
+.event-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.event-card h3 {
+    margin-bottom: 12px;
+}
+
+.event-card p {
+    margin: 12px 0;
+    color: #74778e;
+}
+
+.choose-event {
+    background: none;
+    border: none;
+    color: #5b5dcb;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.register-section {
+    background: #efeffb;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: 25px auto;
+}
+
+input, select {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+form .btn {
+    width: 100%;
+    margin-top: 15px;
+}
+
+footer {
+    background: #292d63;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    margin-top: 10px;
+}
+
+/* LOGIN PAGE */
+
+.login-layout {
+    display: flex;
+    max-width: 1000px;
+    margin: 60px auto;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px #ddd;
+}
+
+.welcome {
+    background: linear-gradient(140deg, #292d63, #6566d9);
+    color: white;
+    padding: 70px 40px;
+    width: 45%;
+}
+
+.welcome h1 {
+    margin-bottom: 20px;
+}
+
+.login-panel {
+    padding: 55px 40px;
+    width: 55%;
+    text-align: center;
+}
+
+.login-panel h2 {
+    margin-bottom: 12px;
+}
+
+.login-panel p {
+    margin: 12px 0;
+}
+
+.login-panel a {
+    color: #5b5dcb;
+    text-decoration: none;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .event-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .login-layout {
+        flex-direction: column;
+        margin: 20px;
+    }
+
+    .welcome, .login-panel {
+        width: 100%;
+    }
+}
